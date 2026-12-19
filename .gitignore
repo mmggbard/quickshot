@@ -1,0 +1,27 @@
+# Build outputs
+build/
+out/
+dist/
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.res
+*.log
+*.tlog
+*.exe
+
+# IDE & Editor
+.vs/
+.vscode/
+*.user
+*.suo
+*.sln.docstates
+
+# Local runtime config
+*.ini
+!sample*.ini
+*.tmp
+Thumbs.db
+.DS_Store
